@@ -29,12 +29,12 @@
     <h1>Python, Spyder, JupyterLab and the scientific stack — running from a folder.</h1>
     <p class="tagline">WinPython is a portable Python distribution for Windows 10/11. Unzip it anywhere — a disk, a network share, a USB key — and it runs. Nothing is installed, nothing is written to the registry, and you can keep as many of them side by side as you like.</p>
     <p>
-        <a class="badge" href="https://github.com/winpython/winpython/releases/tag/2026-04">
-            <strong>Latest: 2026-04</strong> <span>· 27 October 2026 · release notes →</span>
+        <a class="badge" href="https://github.com/winpython/winpython/releases/tag/2026-05">
+            <strong>Latest: 2026-05</strong> <span>· 21 December 2026 · release notes →</span>
         </a>
     </p>
     <div class="cta-row">
-        <a class="btn btn-primary" href="#download">Download 2026-04</a>
+        <a class="btn btn-primary" href="#download">Download 2026-05</a>
         <a class="btn btn-ghost" href="#reproduce">Reproduce the package set</a>
     </div>
 </header>
@@ -43,95 +43,31 @@
 
 <!-- ============================================================ -->
 <section id="download">
-    <h2>Download — WinPython 2026-04</h2>
-    <p class="lede">Released 27 October 2026, built entirely in GitHub Actions. 64-bit only. Every installer is a self-extracting 7-Zip archive: there is no setup wizard, it just unpacks a folder.</p>
+    <h2>Download — WinPython 2026-05</h2>
+    <p class="lede">Released 21 December 2026, built entirely in GitHub Actions. 64-bit only. Every installer is a self-extracting 7-Zip archive: there is no setup wizard, it just unpacks a folder.</p>
 
-    <p class="highlights">Python 3.13.18, 3.14.10 and 3.15.2 · <a href="https://github.com/winpython/winpython/releases/tag/2026-04">what changed</a> · the exact version of every package is in the <b>packages</b> link on each build below.</p>
+    <p class="highlights">Python 3.14.11 and 3.15.3 · <a href="https://github.com/winpython/winpython/releases/tag/2026-05">what changed</a> · the exact version of every package is in the <b>packages</b> link on each build below.</p>
 
     <div class="cards">
 
         <!-- ---------------- 3.14 ---------------- -->
         <div class="card featured">
             <h3>Python 3.14 <span class="tag">Recommended</span></h3>
-            <p class="card-sub size">WinPython 3.14.10.0 — Python 3.14.10. This is the one we will keep updating over the coming year, so start here unless you have a reason not to.</p>
+            <p class="card-sub size">WinPython 3.14.11.0 — Python 3.14.11. This is the one we will keep updating over the coming year, so start here unless you have a reason not to. The free-threaded builds have moved to 3.15.</p>
 
             <div class="build">
-                <div class="name">slim <span class="size">— 682 MB</span></div>
+                <div class="name">slim <span class="size">— 670 MB</span></div>
                 <p class="desc">The full scientific environment: Spyder, JupyterLab, the Qt stack, the data and AI libraries.</p>
                 <div class="links">
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.14.10.0slim.exe">.exe</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.14.11.0slim.exe">.exe</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.14.10.0slim.7z">.7z</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.14.11.0slim.7z">.7z</a>
                     <span class="sep">·</span>
-                    <a href="https://sourceforge.net/projects/winpython/files/WinPython_3.14/3.14.10.0/">SourceForge</a>
+                    <a href="https://sourceforge.net/projects/winpython/files/WinPython_3.14/3.14.11.0/">SourceForge</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslim-64bit-3.14.10.0.md">packages</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslim-64bit-3.14.11.0.md">packages</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_10_0slim.toml">pylock</a>
-                </div>
-            </div>
-
-            <div class="build">
-                <div class="name">slimf <span class="size">— 432 MB · free-threading</span></div>
-                <p class="desc">Free-threaded (no GIL) build. No Qt stack, and a number of binary packages are still missing upstream.</p>
-                <div class="links">
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.14.10.0slimf.exe">.exe</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.14.10.0slimf.7z">.7z</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslimf-64bit-3.14.10.0.md">packages</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_10_0slimf.toml">pylock</a>
-                </div>
-            </div>
-
-            <div class="build">
-                <div class="name">dot <span class="size">— 18 MB</span></div>
-                <p class="desc">Bare portable Python 3.14.</p>
-                <div class="links">
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.14.10.0dot.exe">.exe</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.14.10.0dot.zip">.zip</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondot-64bit-3.14.10.0.md">packages</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_10_0dot.toml">pylock</a>
-                </div>
-            </div>
-
-            <div class="build">
-                <div class="name">dotf <span class="size">— 18 MB · free-threading</span></div>
-                <p class="desc">Bare free-threaded Python 3.14.</p>
-                <div class="links">
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.14.10.0dotf.exe">.exe</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.14.10.0dotf.zip">.zip</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondotf-64bit-3.14.10.0.md">packages</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_10_0dotf.toml">pylock</a>
-                </div>
-            </div>
-        </div>
-
-        <!-- ---------------- 3.13 ---------------- -->
-        <div class="card">
-            <h3>Python 3.13 <span class="tag muted">Previous</span></h3>
-            <p class="card-sub size">WinPython 3.13.18.0 — Python 3.13.18. Still built, and the safest bet if a dependency you need has no 3.14 wheel yet.</p>
-
-            <div class="build">
-                <div class="name">slim <span class="size">— 674 MB</span></div>
-                <p class="desc">The full scientific environment, on Python 3.13.</p>
-                <div class="links">
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.13.18.0slim.exe">.exe</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.13.18.0slim.7z">.7z</a>
-                    <span class="sep">·</span>
-                    <a href="https://sourceforge.net/projects/winpython/files/WinPython_3.13/3.13.18.0/">SourceForge</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslim-64bit-3.13.18.0.md">packages</a>
-                    <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_13_18_0slim.toml">pylock</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_11_0slim.toml">pylock</a>
                 </div>
             </div>
 
@@ -139,15 +75,15 @@
                 <div class="name">dot <span class="size">— 17 MB</span></div>
                 <p class="desc">Bare portable Python plus <code>pip</code> and <code>wppm</code>. Start here and add exactly what you need.</p>
                 <div class="links">
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.13.18.0dot.exe">.exe</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.14.11.0dot.exe">.exe</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.13.18.0dot.zip">.zip</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.14.11.0dot.zip">.zip</a>
                     <span class="sep">·</span>
-                    <a href="https://sourceforge.net/projects/winpython/files/WinPython_3.13/3.13.18.0/">SourceForge</a>
+                    <a href="https://sourceforge.net/projects/winpython/files/WinPython_3.14/3.14.11.0/">SourceForge</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondot-64bit-3.13.18.0.md">packages</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondot-64bit-3.14.11.0.md">packages</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_13_18_0dot.toml">pylock</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_11_0dot.toml">pylock</a>
                 </div>
             </div>
         </div>
@@ -155,65 +91,65 @@
         <!-- ---------------- 3.15 ---------------- -->
         <div class="card">
             <h3>Python 3.15 <span class="tag muted">New</span></h3>
-            <p class="card-sub size">WinPython 3.15.2.0 — Python 3.15.2. The first full set of 3.15 builds. Wheels are still arriving, so expect gaps.</p>
+            <p class="card-sub size">WinPython 3.15.3.0 — Python 3.15.3. Spyder and JupyterLab are in now, but a few packages of the 3.14 set still wait on 3.15 wheels. The free-threaded builds live here.</p>
 
             <div class="build">
-                <div class="name">slim <span class="size">— 539 MB</span></div>
-                <p class="desc">Most of the scientific stack and the Qt stack. No Spyder or JupyterLab yet: they still wait on 3.15 wheels.</p>
+                <div class="name">slim <span class="size">— 623 MB</span></div>
+                <p class="desc">The scientific environment on Python 3.15, Spyder and JupyterLab included. A few packages are still missing, such as h5py, keras and cvxpy.</p>
                 <div class="links">
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.15.2.0slim.exe">.exe</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.15.3.0slim.exe">.exe</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.15.2.0slim.7z">.7z</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.15.3.0slim.7z">.7z</a>
                     <span class="sep">·</span>
-                    <a href="https://sourceforge.net/projects/winpython/files/WinPython_3.15/3.15.2.0/">SourceForge</a>
+                    <a href="https://sourceforge.net/projects/winpython/files/WinPython_3.15/3.15.3.0/">SourceForge</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslim-64bit-3.15.2.0.md">packages</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslim-64bit-3.15.3.0.md">packages</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_2_0slim.toml">pylock</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_3_0slim.toml">pylock</a>
                 </div>
             </div>
 
             <div class="build">
-                <div class="name">slimf <span class="size">— 311 MB · free-threading</span></div>
-                <p class="desc">Free-threaded, no Qt stack. The smallest package set of the release.</p>
+                <div class="name">slimf <span class="size">— 425 MB · free-threading</span></div>
+                <p class="desc">Free-threaded (no GIL) build. No Qt stack, and a number of binary packages are still missing upstream.</p>
                 <div class="links">
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.15.2.0slimf.exe">.exe</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.15.3.0slimf.exe">.exe</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.15.2.0slimf.7z">.7z</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.15.3.0slimf.7z">.7z</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslimf-64bit-3.15.2.0.md">packages</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslimf-64bit-3.15.3.0.md">packages</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_2_0slimf.toml">pylock</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_3_0slimf.toml">pylock</a>
                 </div>
             </div>
 
             <div class="build">
-                <div class="name">dot <span class="size">— 19 MB</span></div>
+                <div class="name">dot <span class="size">— 18 MB</span></div>
                 <p class="desc">Bare portable Python 3.15.</p>
                 <div class="links">
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.15.2.0dot.exe">.exe</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.15.3.0dot.exe">.exe</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.15.2.0dot.zip">.zip</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.15.3.0dot.zip">.zip</a>
                     <span class="sep">·</span>
-                    <a href="https://sourceforge.net/projects/winpython/files/WinPython_3.15/3.15.2.0/">SourceForge</a>
+                    <a href="https://sourceforge.net/projects/winpython/files/WinPython_3.15/3.15.3.0/">SourceForge</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondot-64bit-3.15.2.0.md">packages</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondot-64bit-3.15.3.0.md">packages</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_2_0dot.toml">pylock</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_3_0dot.toml">pylock</a>
                 </div>
             </div>
 
             <div class="build">
-                <div class="name">dotf <span class="size">— 19 MB · free-threading</span></div>
+                <div class="name">dotf <span class="size">— 18 MB · free-threading</span></div>
                 <p class="desc">Bare free-threaded Python 3.15.</p>
                 <div class="links">
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.15.2.0dotf.exe">.exe</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.15.3.0dotf.exe">.exe</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/releases/download/2026-04/WinPython64-3.15.2.0dotf.zip">.zip</a>
+                    <a href="https://github.com/winpython/winpython/releases/download/2026-05/WinPython64-3.15.3.0dotf.zip">.zip</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondotf-64bit-3.15.2.0.md">packages</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondotf-64bit-3.15.3.0.md">packages</a>
                     <span class="sep">·</span>
-                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_2_0dotf.toml">pylock</a>
+                    <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_3_0dotf.toml">pylock</a>
                 </div>
             </div>
         </div>
@@ -221,7 +157,7 @@
     </div>
 
     <p style="margin-top:1.25rem" class="footnotes">
-        All files: <a href="https://github.com/winpython/winpython/releases/tag/2026-04">GitHub release</a> ·
+        All files: <a href="https://github.com/winpython/winpython/releases/tag/2026-05">GitHub release</a> ·
         <a href="https://sourceforge.net/projects/winpython/files/winpython/">SourceForge</a> ·
         checksums for every file (MD5, SHA-1, SHA-256, blake2b) in <a href="md5_sha1.txt">md5_sha1.txt</a>.
     </p>
@@ -241,58 +177,40 @@
             </thead>
             <tbody>
                 <tr>
-                    <td class="mono">3.13.18.0 slim</td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_13_18_0slim.toml">pylock</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_13_18_0slim.txt">requir</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslim-64bit-3.13.18.0.md">list</a></td>
+                    <td class="mono">3.14.11.0 slim</td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_11_0slim.toml">pylock</a></td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_14_11_0slim.txt">requir</a></td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslim-64bit-3.14.11.0.md">list</a></td>
                 </tr>
                 <tr>
-                    <td class="mono">3.13.18.0 dot</td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_13_18_0dot.toml">pylock</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_13_18_0dot.txt">requir</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondot-64bit-3.13.18.0.md">list</a></td>
+                    <td class="mono">3.14.11.0 dot</td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_11_0dot.toml">pylock</a></td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_14_11_0dot.txt">requir</a></td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondot-64bit-3.14.11.0.md">list</a></td>
                 </tr>
                 <tr>
-                    <td class="mono">3.14.10.0 slim</td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_10_0slim.toml">pylock</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_14_10_0slim.txt">requir</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslim-64bit-3.14.10.0.md">list</a></td>
+                    <td class="mono">3.15.3.0 slim</td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_3_0slim.toml">pylock</a></td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_15_3_0slim.txt">requir</a></td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslim-64bit-3.15.3.0.md">list</a></td>
                 </tr>
                 <tr>
-                    <td class="mono">3.14.10.0 slimf</td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_10_0slimf.toml">pylock</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_14_10_0slimf.txt">requir</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslimf-64bit-3.14.10.0.md">list</a></td>
+                    <td class="mono">3.15.3.0 slimf</td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_3_0slimf.toml">pylock</a></td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_15_3_0slimf.txt">requir</a></td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslimf-64bit-3.15.3.0.md">list</a></td>
                 </tr>
                 <tr>
-                    <td class="mono">3.14.10.0 dot / dotf</td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_10_0dot.toml">pylock</a> · <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_14_10_0dotf.toml">pylock f</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_14_10_0dot.txt">requir</a> · <a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_14_10_0dotf.txt">requir f</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondot-64bit-3.14.10.0.md">list</a></td>
-                </tr>
-                <tr>
-                    <td class="mono">3.15.2.0 slim</td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_2_0slim.toml">pylock</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_15_2_0slim.txt">requir</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslim-64bit-3.15.2.0.md">list</a></td>
-                </tr>
-                <tr>
-                    <td class="mono">3.15.2.0 slimf</td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_2_0slimf.toml">pylock</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_15_2_0slimf.txt">requir</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythonslimf-64bit-3.15.2.0.md">list</a></td>
-                </tr>
-                <tr>
-                    <td class="mono">3.15.2.0 dot / dotf</td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_2_0dot.toml">pylock</a> · <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_2_0dotf.toml">pylock f</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_15_2_0dot.txt">requir</a> · <a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_15_2_0dotf.txt">requir f</a></td>
-                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondot-64bit-3.15.2.0.md">list</a></td>
+                    <td class="mono">3.15.3.0 dot / dotf</td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_3_0dot.toml">pylock</a> · <a href="https://github.com/winpython/winpython/blob/master/changelogs/pylock.64-3_15_3_0dotf.toml">pylock f</a></td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_15_3_0dot.txt">requir</a> · <a href="https://github.com/winpython/winpython/blob/master/changelogs/requir.64-3_15_3_0dotf.txt">requir f</a></td>
+                    <td><a href="https://github.com/winpython/winpython/blob/master/changelogs/WinPythondot-64bit-3.15.3.0.md">list</a></td>
                 </tr>
             </tbody>
         </table>
     </div>
 
-    <p class="footnotes">Lock and requirement files for every build of the cycle, betas included, live in <a href="https://github.com/winpython/winpython/tree/master/winpython/portable/cycle_2026_04">winpython/portable/cycle_2026_04</a>. Want a different package set? Fork the repository, edit the requirements, and run the <a href="https://github.com/winpython/winpython/blob/master/.github/workflows/build_winpython_cycle.yml">build workflow</a> in your own GitHub Actions.</p>
+    <p class="footnotes">Lock and requirement files for every build of the cycle, betas included, live in <a href="https://github.com/winpython/winpython/tree/master/winpython/portable/cycle_2026_05">winpython/portable/cycle_2026_05</a>. Want a different package set? Fork the repository, edit the requirements, and run the <a href="https://github.com/winpython/winpython/blob/master/.github/workflows/build_winpython_cycle.yml">build workflow</a> in your own GitHub Actions.</p>
 </section>
 
 <hr class="rule" />
@@ -379,7 +297,7 @@
     <div class="wrap">
         <img src="images/small_logos.png" alt="" />
         <p>© 2009–2013 Pierre Raybaut; 2014–2026+ <a href="https://github.com/winpython/winpython/graphs/contributors">The WinPython Development Team</a>. Released under the <a href="https://github.com/winpython/winpython.github.io/blob/master/LICENSE">MIT licence</a>.</p>
-        <p>Last updated 2026-10-27.</p>
+        <p>Last updated 2026-12-22.</p>
     </div>
 </footer>
 

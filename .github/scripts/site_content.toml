@@ -4,28 +4,27 @@
 # sizes, hashes, every download URL -- is read off the hashes_*.md the build
 # uploads. This file is the whole of the per-cycle hand edit.
 #
-# It currently holds 2026-04, the last final release, so it is a worked example
+# It currently holds 2026-05, the last final release, so it is a worked example
 # rather than a template of placeholders. Editing it for a cycle means: the
 # release block, and the [release.pythons] line for each minor.
 
 [release]
 # title as it appears in the archive and in md5_sha1.txt
-title = "WinPython 2026-04"
+title = "WinPython 2026-05"
 # publication date; leave out to use the day the generator runs
-date = "2026-10-27"
+date = "2026-12-21"
 # the suffix on file names, "" for a final. Betas do not go on the site, so
 # this is normally "" -- it exists because the file names carry it.
 level = ""
-notes_url = "https://github.com/winpython/winpython/releases/tag/2026-04"
-highlights = """Python-3.13.18, Python-3.14.10, Python-3.15.2, numpy-2.5.3, pandas-3.0.5, scipy-1.18.1,
-           polars-2.1.0, duckdb-2.0.0, numba-0.68.0, jupyterlab-4.6.4, spyder-6.1.7, wppm-17.14.20261027"""
+notes_url = "https://github.com/winpython/winpython/releases/tag/2026-05"
+highlights = """Python-3.14.11, Python-3.15.3, numpy-2.5.4, pandas-3.1.1, scipy-1.18.1,
+           polars-2.2.0, duckdb-2.0.0, numba-0.68.1, jupyterlab-4.6.7, spyder-6.1.9, wppm-18.0.20261220"""
 
 # The interpreter each WinPython minor ships. Not derivable: WinPython 3.15.0.4
 # shipped Python 3.15.0rc1, and the fourth number is WinPython's own.
 [release.pythons]
-"3.13" = "3.13.18"
-"3.14" = "3.14.10"
-"3.15" = "3.15.2"
+"3.14" = "3.14.11"
+"3.15" = "3.15.3"
 
 # How each flavor is described. Stable between cycles; a new flavor needs a line.
 [flavors.dot]
