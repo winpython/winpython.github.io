@@ -132,7 +132,7 @@ def builds_from(rows: list[Row]) -> dict:
     pattern = re.compile(
         r"^WinPython(?P<arch>\d+)-(?P<ver2>\d[\d.]*?)"
         rf"(?P<flavor>{'|'.join(sorted(flavors, key=len, reverse=True))})"
-        r"(?P<level>[a-z0-9]*)\.(?P<format>exe|zip|7z)$"
+        r"(?P<level>_?[a-z0-9]*)\.(?P<format>exe|zip|7z)$"
     )
     for row in rows:
         match = pattern.match(row.name)
