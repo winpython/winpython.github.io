@@ -123,6 +123,13 @@ class TestBuildsFrom:
         builds = render.builds_from(render.read_hash_rows(one_cycle))
         assert "slim" not in builds["3.14"]["3.14.7.0"]
 
+    def test_a_post_release_is_read(self, render, tmp_path):
+        write_hashes(tmp_path, "3.14.7.0slim_post1", [
+            "WinPython64-3.14.7.0slim_post1.exe", "WinPython64-3.14.7.0slim_post1.7z",
+            "WinPythonslim-64bit-3.14.7.0_post1.md"])
+        builds = render.builds_from(render.read_hash_rows(tmp_path))
+        assert builds == {"3.14": {"3.14.7.0": {"slim": ["exe", "7z"]}}}
+
     def test_the_installer_is_listed_first(self, render, one_cycle):
         """exe, then zip or 7z -- the order every entry in the archive uses."""
         builds = render.builds_from(render.read_hash_rows(one_cycle))
